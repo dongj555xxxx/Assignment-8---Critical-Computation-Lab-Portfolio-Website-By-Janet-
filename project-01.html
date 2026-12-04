@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Project 01 — Janet Dong</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+
+    <style>
+        .project-page {
+            padding: 70px 0;
+        }
+
+        .project-number {
+            color: #43D9D9;
+            letter-spacing: 4px;
+            font-size: 13px;
+        }
+
+        .project-title {
+            color: #D93BCE;
+            font-size: clamp(45px, 9vw, 100px);
+            line-height: 0.95;
+            margin: 35px 0;
+            text-shadow: 3px 3px #43D9D9;
+        }
+
+        .project-description {
+            color: #43D9D9;
+            max-width: 650px;
+            font-size: 17px;
+            line-height: 1.7;
+            margin-bottom: 50px;
+        }
+
+        #sketch-container {
+            background: #171717;
+            border: 2px solid #43D9D9;
+            padding: 25px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #sketch-container canvas {
+            max-width: 100%;
+            height: auto !important;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 35px;
+            color: #D93BCE;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <a href="index.html" class="logo">JANET DONG.</a>
+
+    <nav>
+        <a href="index.html#projects">PROJECTS</a>
+        <a href="index.html#about">ABOUT</a>
+        <a href="index.html#journal">JOURNAL</a>
+    </nav>
+</header>
+
+<main class="project-page">
+
+    <p class="project-number">
+        PROJECT 01 / CREATIVE COMPUTATION
+    </p>
+
+    <h1 class="project-title">
+        LOCATING SPACE,<br>
+        LOCATING PLACE.
+    </h1>
+
+    <p class="project-description">
+        A geometric illustration exploring the idea of
+        space and place through simple shapes, colors,
+        and composition. The scene represents a quiet
+        outdoor environment with trees, a pathway, and a bench.
+    </p>
+
+    <div id="sketch-container"></div>
+
+    <a class="back-link" href="index.html#projects">
+        ← BACK TO PROJECTS
+    </a>
+
+</main>
+
+<footer>
+    JANET DONG © 2026
+</footer>
+
+<script>
+
+function setup() {
+    let canvas = createCanvas(400, 400);
+    canvas.parent("sketch-container");
+}
+
+function draw() {
+    background(155,170,180);
+
+    fill(90,110,80);
+    ellipse(200,400,530,300);
+
+    fill(130,130,125);
+    rect(40,165,55,60);
+    rect(300,160,60,65);
+
+    fill(105,105,105);
+    triangle(295,160,330,135,365,160);
+
+    fill(65,70,70);
+    rect(0,220,400,50);
+
+    fill(60,65,55);
+
+    rect(25,150,8,80);
+    rect(85,150,8,80);
+    rect(145,150,8,80);
+    rect(205,150,8,80);
+    rect(265,150,8,80);
+    rect(325,150,8,80);
+    rect(385,150,8,80);
+
+    fill(35,55,45);
+
+    ellipse(30,155,65,60);
+    ellipse(90,150,70,65);
+    ellipse(150,155,65,60);
+    ellipse(210,150,70,65);
+    ellipse(270,155,65,60);
+    ellipse(330,150,70,65);
+    ellipse(390,155,65,60);
+
+    push();
+
+    translate(200,320);
+    rotate(0.03);
+
+    fill(75,65,55);
+
+    rect(-40,0,80,8);
+    rect(-25,-23,49,8);
+    rect(-28,8,6,23);
+    rect(22,8,6,23);
+
+    pop();
+
+    blendMode(MULTIPLY);
+    fill(190,190,195,30);
+    rect(0,0,400,400);
+    blendMode(BLEND);
+}
+
+</script>
+
+</body>
+</html>
