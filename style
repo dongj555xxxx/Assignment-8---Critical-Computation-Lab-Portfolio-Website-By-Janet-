@@ -1,0 +1,151 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0D0D0D;
+    color: #FFFFFF;
+    font-family: Arial, sans-serif;
+    padding: 25px 5%;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #43D9D9;
+}
+
+.logo {
+    color: #D93BCE;
+    font-size: 25px;
+    font-weight: 900;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #43D9D9;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #D93BCE;
+}
+
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-bottom: 1px solid #43D9D9;
+}
+
+.hero h1 {
+    font-size: clamp(90px, 19vw, 240px);
+    line-height: 0.8;
+    letter-spacing: -12px;
+    margin: 45px 0;
+    font-weight: 900;
+    color: #D93BCE;
+    text-shadow: 4px 4px #43D9D9;
+}
+
+.hero h1 span {
+    color: #43D9D9;
+}
+
+.hero p {
+    color: #43D9D9;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+section {
+    padding: 100px 0;
+    border-bottom: 1px solid #43D9D9;
+}
+
+section h2 {
+    font-size: clamp(35px, 7vw, 90px);
+    font-weight: 900;
+    letter-spacing: -4px;
+    margin-bottom: 25px;
+    color: #D93BCE;
+}
+
+section p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+#projects {
+    background: #D93BCE;
+    color: #0D0D0D;
+    margin: 0 -5.55%;
+    padding: 100px 5.55%;
+}
+
+#projects h2 {
+    color: #0D0D0D;
+}
+
+#about {
+    background: #43D9D9;
+    color: #0D0D0D;
+    margin: 0 -5.55%;
+    padding: 100px 5.55%;
+}
+
+#about h2 {
+    color: #0D0D0D;
+}
+
+#journal {
+    background: #0D0D0D;
+    color: #43D9D9;
+    margin: 0 -5.55%;
+    padding: 100px 5.55%;
+}
+
+#journal h2 {
+    color: #D93BCE;
+}
+
+footer {
+    padding: 35px 0;
+    color: #43D9D9;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+        align-items: flex-start;
+    }
+
+    .hero h1 {
+        letter-spacing: -5px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+}
