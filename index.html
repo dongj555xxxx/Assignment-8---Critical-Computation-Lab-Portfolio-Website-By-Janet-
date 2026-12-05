@@ -4,72 +4,157 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Janet Dong | Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+  <title>JANET DONG — CC Lab Final Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #0d0d0d;
+      color: #45d5d5;
+      font-family: Arial, Helvetica, sans-serif;
+      padding: 40px 42px;
+    }
+
+    .top-label {
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: 4px;
+      color: #45d5d5;
+      margin-bottom: 75px;
+    }
+
+    .hero-title {
+      font-size: clamp(100px, 25vw, 370px);
+      font-weight: 900;
+      line-height: 0.78;
+      letter-spacing: -12px;
+      margin-left: 0;
+      margin-bottom: 85px;
+      text-transform: uppercase;
+    }
+
+    .hero-title .janet {
+      display: block;
+      color: #d936c9;
+      text-shadow: 6px 6px 0 #45d5d5;
+    }
+
+    .hero-title .dong {
+      display: block;
+      color: #45d5d5;
+      text-shadow: 6px 6px 0 #45d5d5;
+    }
+
+    .subtitle {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: 3px;
+      color: #45d5d5;
+      margin-bottom: 100px;
+    }
+
+    .projects {
+      border-top: 1px solid #45d5d5;
+      padding-top: 35px;
+      margin-top: 30px;
+    }
+
+    .section-title {
+      font-size: 18px;
+      letter-spacing: 4px;
+      margin-bottom: 30px;
+    }
+
+    .project-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0;
+    }
+
+    .project-list a {
+      color: #d936c9;
+      text-decoration: none;
+      font-size: 24px;
+      font-weight: 700;
+      padding: 22px 10px 22px 0;
+      border-bottom: 1px solid #333;
+      transition: color 0.2s ease;
+    }
+
+    .project-list a:hover {
+      color: #45d5d5;
+    }
+
+    @media (max-width: 700px) {
+      body {
+        padding: 28px 22px;
+      }
+
+      .top-label {
+        font-size: 13px;
+        letter-spacing: 2px;
+        margin-bottom: 80px;
+      }
+
+      .hero-title {
+        font-size: 24vw;
+        letter-spacing: -5px;
+        margin-bottom: 65px;
+      }
+
+      .subtitle {
+        font-size: 20px;
+        letter-spacing: 2px;
+      }
+
+      .project-list {
+        grid-template-columns: 1fr;
+      }
+
+      .project-list a {
+        font-size: 20px;
+      }
+    }
+  </style>
 </head>
 
 <body>
+
   <header>
-    <a href="index.html" class="logo">JANET DONG</a>
-    <nav>
-      <a href="#projects">PROJECTS</a>
-      <a href="about.html">ABOUT</a>
-      <a href="journal.html">JOURNAL</a>
-    </nav>
+    <div class="top-label">
+      DESIGN & TECHNOLOGY · PARSONS
+    </div>
+
+    <h1 class="hero-title">
+      <span class="janet">JANET</span>
+      <span class="dong">DONG</span>
+    </h1>
+
+    <p class="subtitle">CC Lab Final Portfolio</p>
   </header>
 
-  <main>
-    <section class="hero">
-      <p class="eyebrow">DESIGN & TECHNOLOGY · PARSONS</p>
-      <h1>JANET<br><span>DONG</span></h1>
-      <p class="intro">CC Lab Final Portfolio</p>
-      <a href="#projects" class="button">EXPLORE MY WORK ↘</a>
-    </section>
+  <section class="projects" id="projects">
+    <h2 class="section-title">SELECTED PROJECTS</h2>
 
-    <section id="projects" class="projects">
-      <h2>PROJECTS <span>(07)</span></h2>
+    <div class="project-list">
+      <a href="project-01.html">01 — Locating Space, Locating Place</a>
+      <a href="project-02.html">02 — Face Generator</a>
+      <a href="project-03.html">03 — Experimental Clock</a>
+      <a href="project-04.html">04 — Exquisite Corpse</a>
+      <a href="project-05.html">05 — Optical Illusion</a>
+      <a href="project-06.html">06 — Data Portrait</a>
+      <a href="project-07.html">07 — Origin Stories and Creation Myths</a>
+    </div>
+  </section>
 
-      <div class="project-grid">
-        <a class="project-card" href="project-01.html">
-          <span>01</span>
-          <h3>Locating Space,<br>Locating Place</h3>
-        </a>
-
-        <a class="project-card" href="project-02.html">
-          <span>02</span>
-          <h3>Face Generator</h3>
-        </a>
-
-        <a class="project-card" href="project-03.html">
-          <span>03</span>
-          <h3>Experimental Clock</h3>
-        </a>
-
-        <a class="project-card" href="project-04.html">
-          <span>04</span>
-          <h3>Exquisite Corpse</h3>
-        </a>
-
-        <a class="project-card" href="project-05.html">
-          <span>05</span>
-          <h3>Optical Illusion</h3>
-        </a>
-
-        <a class="project-card" href="project-06.html">
-          <span>06</span>
-          <h3>Data Portrait</h3>
-        </a>
-
-        <a class="project-card" href="project-07.html">
-          <span>07</span>
-          <h3>Origin Stories and<br>Creation Myths</h3>
-        </a>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <p>JANET DONG © 2026</p>
-  </footer>
 </body>
 </html>
