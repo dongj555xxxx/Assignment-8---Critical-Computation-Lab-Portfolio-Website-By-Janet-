@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experimental Clock | Janet Dong</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+  <script src="sketch-03.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <a href="index.html" class="logo">JANET DONG</a>
+    <nav>
+      <a href="index.html#projects">PROJECTS</a>
+      <a href="about.html">ABOUT</a>
+      <a href="journal.html">JOURNAL</a>
+    </nav>
+  </header>
+
+  <main class="project-detail">
+    <p class="eyebrow">PROJECT 03</p>
+    <h1>Experimental Clock</h1>
+
+    <div class="project-info">
+      <h2>Description</h2>
+      <p>
+        My experimental clock is a Flower Clock. Instead of using seconds or minutes to show time, I use the number of petals on a flower. Every second that passes, one more petal is added to the flower. The flower starts as a small bud, then slowly becomes a complete flower. When the flower reaches 12 petals, it stays complete for a short time and then resets and starts again. This is different from a normal clock because I am not showing the exact time with numbers. The flower itself shows how much time has passed. The more petals there are, the more time has passed. This changes the way I think about time because I can see time as something that grows instead of just something that is counted.
+      </p>
+
+      <h2>Design Process</h2>
+      <p>
+        At the beginning, I brainstormed three different ways to track time. My first idea was a Plant Clock. Time would move forward as a plant grew. The plant could start small, grow taller, develop leaves, and eventually bloom. My second idea was a Water Clock. Time would move forward as water moved and the water level changed. The water could slowly collect in a container and then reset when the container became full. My third idea was a Heartbeat Clock. Time would move forward with each heartbeat. The heart would expand and contract, and one complete heartbeat would represent one unit of time. After thinking about the three ideas, I chose the Flower Clock. I liked the visual idea of watching one flower slowly become complete. I also thought it would be easier to show the passage of time visually with the petals.
+      </p>
+
+      <p>
+        I changed my original Plant Clock idea during the process. At first, I wanted the plant to grow taller, grow leaves, and then make a flower. Later, I decided to focus only on the flower. I wanted the flower to start small and add one petal every second. I also added a blue sky, green grass, and a flower stem to make the clock feel more like a small environment.
+      </p>
+
+      <h2>Reflection</h2>
+      <p>
+        Through this assignment, I learned that a clock does not have to look like a normal clock. Time can be represented through movement, growth, or changes in an object. I also learned how to use millis() to connect an animation to time. In my project, I used millis() to count how many seconds had passed and then used that number to control the number of petals. One thing I found interesting was that changing the rules of the clock also changed how I thought about time. Instead of thinking about time as numbers, I started thinking about time as a process of change. Overall, I liked making an unconventional clock because I could create my own rules for how time works.
+      </p>
+    </div>
+
+    <div class="sketch-container" id="sketch-holder"></div>
+
+    <a href="index.html#projects" class="button">← BACK TO PROJECTS</a>
+  </main>
+
+  <footer>
+    <p>JANET DONG © 2026</p>
+  </footer>
+</body>
+</html>
