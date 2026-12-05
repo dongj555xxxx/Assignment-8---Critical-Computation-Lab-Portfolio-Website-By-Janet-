@@ -1,4 +1,8 @@
 
+/* =========================
+   GLOBAL SETTINGS
+========================= */
+
 * {
     margin: 0;
     padding: 0;
@@ -11,44 +15,57 @@ html {
 
 body {
     background: #0D0D0D;
-    color: #FFFFFF;
-    font-family: Arial, sans-serif;
-    padding: 25px 5%;
+    color: #DDDDDD;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 30px 5%;
+    line-height: 1.8;
 }
+
+/* =========================
+   HEADER & NAVIGATION
+========================= */
 
 header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding-bottom: 20px;
+    padding-bottom: 22px;
     border-bottom: 1px solid #43D9D9;
 }
 
 .logo {
     color: #D93BCE;
-    font-size: 25px;
+    font-size: 24px;
     font-weight: 900;
     text-decoration: none;
+    letter-spacing: 2px;
 }
 
 nav {
     display: flex;
-    gap: 25px;
+    gap: 28px;
+    align-items: center;
 }
 
 nav a {
     color: #43D9D9;
     text-decoration: none;
-    font-size: 12px;
+    font-size: 13px;
     font-weight: bold;
+    letter-spacing: 2px;
+    transition: color 0.2s ease;
 }
 
 nav a:hover {
     color: #D93BCE;
 }
 
+/* =========================
+   HOME PAGE
+========================= */
+
 .hero {
-    min-height: 80vh;
+    min-height: 75vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -57,8 +74,8 @@ nav a:hover {
 
 .hero h1 {
     font-size: clamp(90px, 19vw, 240px);
-    line-height: 0.8;
-    letter-spacing: -12px;
+    line-height: 0.85;
+    letter-spacing: -10px;
     margin: 45px 0;
     font-weight: 900;
     color: #D93BCE;
@@ -71,28 +88,164 @@ nav a:hover {
 
 .hero p {
     color: #43D9D9;
-    font-size: 13px;
+    font-size: 22px;
     font-weight: bold;
-    letter-spacing: 2px;
+    letter-spacing: 3px;
 }
 
+/* =========================
+   GENERAL SECTIONS
+========================= */
+
 section {
-    padding: 100px 0;
-    border-bottom: 1px solid #43D9D9;
+    padding: 65px 0;
+    border-bottom: 1px solid #333333;
 }
 
 section h2 {
-    font-size: clamp(35px, 7vw, 90px);
+    font-size: clamp(25px, 4vw, 38px);
     font-weight: 900;
-    letter-spacing: -4px;
-    margin-bottom: 25px;
+    letter-spacing: 1px;
+    margin-bottom: 22px;
     color: #D93BCE;
 }
 
 section p {
     font-size: 17px;
-    line-height: 1.6;
+    line-height: 1.9;
+    color: #DDDDDD;
+    max-width: 850px;
 }
+
+/* =========================
+   PROJECT PAGES
+========================= */
+
+.project-page {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.project-number {
+    color: #43D9D9;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin: 65px 0 20px;
+}
+
+.project-page h1 {
+    color: #D93BCE;
+    font-size: clamp(45px, 8vw, 95px);
+    font-weight: 900;
+    line-height: 1;
+    letter-spacing: -3px;
+    margin-bottom: 45px;
+    text-shadow: 3px 3px #43D9D9;
+}
+
+.project-page h2 {
+    color: #43D9D9;
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.project-page p {
+    color: #DDDDDD;
+    font-size: 17px;
+    line-height: 1.9;
+    max-width: 850px;
+    margin-bottom: 25px;
+}
+
+/* P5 SKETCH */
+
+.sketch-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 45px auto 65px;
+    overflow: auto;
+}
+
+.sketch-container canvas {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* PROJECT TEXT SECTIONS */
+
+.project-description,
+.design-process,
+.reflection,
+.background-story {
+    margin: 55px 0;
+    padding-top: 30px;
+    border-top: 1px solid #333333;
+}
+
+/* =========================
+   ABOUT & REFLECTION PAGES
+========================= */
+
+.about-page,
+.reflection-page {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.about-page h1,
+.reflection-page h1 {
+    color: #D93BCE;
+    font-size: clamp(55px, 10vw, 120px);
+    line-height: 0.95;
+    letter-spacing: -4px;
+    margin: 35px 0 70px;
+    text-shadow: 4px 4px #43D9D9;
+}
+
+.about-page h2,
+.reflection-page h2 {
+    color: #43D9D9;
+    font-size: 19px;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.about-page p,
+.reflection-page p {
+    color: #DDDDDD;
+    font-size: 17px;
+    line-height: 1.9;
+    max-width: 850px;
+}
+
+/* =========================
+   LINKS
+========================= */
+
+a.back-link,
+.back-link {
+    display: inline-block;
+    color: #D93BCE;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin: 45px 0;
+}
+
+a.back-link:hover,
+.back-link:hover {
+    color: #43D9D9;
+}
+
+/* =========================
+   PROJECT LIST
+========================= */
 
 #projects {
     background: #D93BCE;
@@ -105,47 +258,71 @@ section p {
     color: #0D0D0D;
 }
 
-#about {
-    background: #43D9D9;
+#projects a {
     color: #0D0D0D;
-    margin: 0 -5.55%;
-    padding: 100px 5.55%;
+    text-decoration: none;
 }
 
-#about h2 {
-    color: #0D0D0D;
+#projects a:hover {
+    color: #FFFFFF;
 }
 
-#journal {
-    background: #0D0D0D;
-    color: #43D9D9;
-    margin: 0 -5.55%;
-    padding: 100px 5.55%;
-}
-
-#journal h2 {
-    color: #D93BCE;
-}
+/* =========================
+   FOOTER
+========================= */
 
 footer {
     padding: 35px 0;
     color: #43D9D9;
     font-size: 12px;
     font-weight: bold;
+    letter-spacing: 2px;
 }
 
+/* =========================
+   MOBILE
+========================= */
+
 @media (max-width: 600px) {
+
+    body {
+        padding: 22px 5%;
+    }
+
     header {
         flex-direction: column;
         gap: 20px;
         align-items: flex-start;
     }
 
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
     .hero h1 {
         letter-spacing: -5px;
     }
 
-    nav {
-        gap: 15px;
+    .hero p {
+        font-size: 18px;
+    }
+
+    .project-page h1 {
+        letter-spacing: -2px;
+    }
+
+    .project-page p,
+    .about-page p,
+    .reflection-page p {
+        font-size: 15px;
+    }
+
+    .sketch-container {
+        justify-content: flex-start;
+    }
+
+    section {
+        padding: 45px 0;
     }
 }
