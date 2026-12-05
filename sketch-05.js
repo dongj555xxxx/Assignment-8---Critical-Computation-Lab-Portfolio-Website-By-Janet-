@@ -1,40 +1,44 @@
 
-let angleOffset = 0;
-
 function setup() {
   let canvas = createCanvas(600, 600);
   canvas.parent("sketch-holder");
+  noStroke();
 }
 
 function draw() {
-  background(15, 12, 25);
-
+  background(255);
   translate(width / 2, height / 2);
+  let time = millis() * 0.001;
 
-  let t = millis() * 0.001;
-  angleOffset += 0.008;
+  for (let i = 0; i < 10; i++) {
+    for (let j = 0; j < 16; j++) {
 
-  noStroke();
+      let angle = j * 0.4 + i * 0.35 + time * 0.5;
+      let distance = (i + 2) * 22;
+      let x = cos(angle) * distance;
+      let y = sin(angle) * distance;
 
-  for (let ring = 1; ring <= 12; ring++) {
-    let radius = ring * 22;
-
-    for (let i = 0; i < 48; i++) {
-      let angle = TWO_PI * i / 48 + angleOffset;
-      let movement = sin(t * 2 + i * 0.3 + ring) * 12;
-
-      let x = cos(angle) * (radius + movement);
-      let y = sin(angle) * (radius + movement);
-
-      let size = 5 + sin(t * 3 + i * 0.2 + ring) * 3;
-
-      if (ring % 2 === 0) {
-        fill(240, 65, 190);
+      if (j % 2 == 0) {
+        fill(255, 105, 165);
       } else {
-        fill(255, 160, 220);
+        fill(255, 185, 215);
       }
 
-      ellipse(x, y, size, size);
+      let wave = sin(time * 2 + i * 0.5);
+      let size;
+
+      if (wave > 0) {
+        size = 12 + wave * 10;
+      } else {
+        size = 12;
+      }
+
+      push();
+      translate(x, y);
+      rotate(angle + time * 0.3);
+      ellipse(0, 0, size, size);
+      pop();
+
     }
   }
 }
