@@ -1,79 +1,47 @@
 
 function setup() {
-  createCanvas(400, 400);
+  let canvas = createCanvas(400, 400);
+  canvas.parent("sketch-holder");
 }
 
 function draw() {
-  background(155, 170, 180);
-
-  // Ground
-  noStroke();
-  fill(110, 145, 95);
-  ellipse(200, 390, 520, 180);
-
-  // Buildings
-  fill(190, 190, 180);
-  rect(35, 95, 90, 170);
-  rect(135, 65, 105, 200);
-  rect(250, 115, 100, 150);
-
-  fill(125, 135, 140);
-  triangle(35, 95, 80, 55, 125, 95);
-  triangle(135, 65, 187, 25, 240, 65);
-  triangle(250, 115, 300, 75, 350, 115);
-
-  // Windows
-  fill(75, 100, 110);
-  for (let x = 50; x < 115; x += 28) {
-    for (let y = 120; y < 245; y += 38) {
-      rect(x, y, 14, 20);
-    }
-  }
-
-  for (let x = 150; x < 225; x += 30) {
-    for (let y = 90; y < 245; y += 40) {
-      rect(x, y, 16, 22);
-    }
-  }
-
-  for (let x = 265; x < 340; x += 30) {
-    for (let y = 140; y < 245; y += 38) {
-      rect(x, y, 16, 20);
-    }
-  }
-
-  // Trees
-  for (let x of [55, 145, 270, 350]) {
-    fill(90, 75, 55);
-    rect(x - 5, 245, 10, 65);
-    fill(55, 100, 65);
-    ellipse(x, 235, 65, 65);
-    ellipse(x - 18, 250, 45, 45);
-    ellipse(x + 18, 250, 45, 45);
-  }
-
-  // Fence
-  fill(225, 215, 190);
-  for (let x = 15; x < 390; x += 25) {
-    rect(x, 300, 5, 45);
-  }
-  rect(15, 310, 370, 5);
-  rect(15, 330, 370, 5);
-
-  // Bench
+  background(155,170,180);
+  fill(90,110,80);
+  ellipse(200,400,530,300);
+  fill(130,130,125);
+  rect(40,165,55,60);
+  rect(300,160,60,65);
+  fill(105,105,105);
+  triangle(295,160,330,135,365,160);
+  fill(65,70,70)
+  rect(0,220,400,50);
+  fill(60,65,55);
+  rect(25,150,8,80);
+  rect(85,150,8,80);
+  rect(145,150,8,80);
+  rect(205,150,8,80);
+  rect(265,150,8,80);
+  rect(325,150,8,80);
+  rect(385,150,8,80);
+  fill(35,55,45);
+  ellipse(30,155,65,60);
+  ellipse(90,150,70,65);
+  ellipse(150,155,65,60);
+  ellipse(210,150,70,65);
+  ellipse(270,155,65,60);
+  ellipse(330,150,70,65);
+  ellipse(390,155,65,60);
   push();
-  translate(205, 315);
-  fill(90, 65, 45);
-  rect(-35, -12, 70, 8);
-  rect(-35, 0, 70, 8);
-  rect(-28, 8, 6, 25);
-  rect(22, 8, 6, 25);
+  translate(200,320);
+  rotate(0.03);
+  fill(75,65,55);
+  rect(-40,0,80,8);
+  rect(-25,-23,49,8);
+  rect(-28,8,6,23);
+  rect(22,8,6,23);
   pop();
-
-  // Soft color overlay
   blendMode(MULTIPLY);
-  fill(180, 150, 180, 35);
-  rect(0, 0, width, height);
+  fill(190,190,195,30);
+  rect(0,0,400,400);
   blendMode(BLEND);
 }
-
