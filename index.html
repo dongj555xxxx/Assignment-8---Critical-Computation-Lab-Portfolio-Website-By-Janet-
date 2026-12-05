@@ -24,6 +24,27 @@
       padding: 40px 42px;
     }
 
+    nav {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 35px;
+      margin-bottom: 75px;
+      font-size: 15px;
+      font-weight: bold;
+      letter-spacing: 3px;
+    }
+
+    nav a {
+      color: #45d5d5;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    nav a:hover {
+      color: #d936c9;
+    }
+
     .top-label {
       font-size: 21px;
       font-weight: 800;
@@ -99,6 +120,14 @@
         padding: 28px 22px;
       }
 
+      nav {
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        gap: 20px;
+        font-size: 12px;
+        margin-bottom: 65px;
+      }
+
       .top-label {
         font-size: 13px;
         letter-spacing: 2px;
@@ -128,6 +157,12 @@
 </head>
 
 <body>
+
+  <nav>
+    <a href="#projects">PROJECTS</a>
+    <a href="about.html">ABOUT</a>
+    <a href="reflection.html">REFLECTION</a>
+  </nav>
 
   <header>
     <div class="top-label">
