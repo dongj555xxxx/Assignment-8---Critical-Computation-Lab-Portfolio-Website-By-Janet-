@@ -1,5 +1,6 @@
 
 let startTime;
+let petalCount = 0;
 
 function setup() {
   let canvas = createCanvas(600, 600);
@@ -8,64 +9,78 @@ function setup() {
 }
 
 function draw() {
-  // Background
-  background(165, 205, 230);
+  // sky
+  background(150, 210, 255);
 
-  // Grass
+  // grass
+  fill(100, 180, 90);
   noStroke();
-  fill(110, 155, 95);
-  rect(0, 430, width, 170);
+  rect(0, 450, width, 150);
 
-  // Sun
-  fill(255, 220, 130);
-  ellipse(490, 100, 85, 85);
+  let timePassed = millis() - startTime;
 
-  // Time cycle: 12 seconds growing + 2 seconds complete
-  let elapsed = (millis() - startTime) / 1000;
-  let cycleTime = elapsed % 14;
-  let petalCount = min(floor(cycleTime) + 1, 12);
+  // one petal every second
+  petalCount = floor(timePassed / 1000);
 
+  // Restart
+  if (timePassed >= 14000) {
+    startTime = millis();
+    petalCount = 0;
+  }
+
+  // flower
+  drawStem();
+  drawFlower();
+}
+
+function drawStem() {
   // Stem
-  stroke(65, 125, 75);
-  strokeWeight(12);
-  line(300, 330, 300, 490);
+  stroke(60, 140, 70);
+  strokeWeight(10);
+  line(300, 450, 300, 300);
 
-  // Leaves
+  // Leaf
   noStroke();
-  fill(75, 145, 85);
-  ellipse(265, 415, 75, 30);
-  ellipse(335, 455, 75, 30);
+  fill(70, 160, 80);
+  ellipse(275, 390, 70, 30);
+}
 
-  // Flower center
-  let flowerX = 300;
-  let flowerY = 270;
-  let petalSize = 75;
+function drawFlower() {
+  push();
+  translate(300, 300);
+
+  noStroke();
 
   // Petals
-  push();
-  translate(flowerX, flowerY);
-
   for (let i = 0; i < petalCount; i++) {
-    let angle = TWO_PI * i / 12;
-
     push();
+
+    let angle = TWO_PI / 12 * i;
     rotate(angle);
-    noStroke();
-    fill(245, 125, 175);
-    ellipse(0, -petalSize * 0.65, 48, petalSize);
+
+    fill(255, 120, 160);
+    ellipse(0, -55, 45, 85);
+
     pop();
   }
 
-  // Center
-  noStroke();
-  fill(255, 205, 80);
-  ellipse(0, 0, 65, 65);
+  // Yellow flower center
+  fill(255, 190, 50);
+  ellipse(0, 0, 40, 40);
+
+  // Small dots in the flower center
+  fill(180, 120, 40);
+
+  for (let i = 0; i < 8; i++) {
+    let angle = TWO_PI / 8 * i;
+
+    ellipse(
+      cos(angle) * 12,
+      sin(angle) * 12,
+      4,
+      4
+    );
+  }
 
   pop();
-
-  // Small time indicator
-  fill(40);
-  textAlign(CENTER);
-  textSize(18);
-  text(petalCount + " / 12 PETALS", 300, 550);
 }
