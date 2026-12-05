@@ -326,3 +326,62 @@ footer {
         padding: 45px 0;
     }
 }
+
+/* =========================
+   PROJECT PAGE FINAL TOUCHES
+========================= */
+
+/* Back to Projects link */
+.back-link,
+a.back-link,
+.project-page a[href*="index.html"] {
+    display: inline-block;
+    color: #43D9D9 !important;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-decoration: none !important;
+    text-transform: uppercase;
+    margin: 35px 0;
+    transition: color 0.2s ease;
+}
+
+.back-link:hover,
+a.back-link:hover,
+.project-page a[href*="index.html"]:hover {
+    color: #D93BCE !important;
+}
+
+/* Project descriptions */
+.project-page p,
+.project-description p,
+.description p {
+    color: #B8DADA;
+    font-size: 17px;
+    line-height: 1.9;
+    font-weight: 400;
+    letter-spacing: 0.2px;
+}
+
+/* Description headings */
+.project-page h2,
+.project-description h2 {
+    color: #43D9D9;
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+/* Project text sections */
+.project-description,
+.design-process,
+.reflection,
+.background-story {
+    border-top: 1px solid #333333;
+    padding-top: 30px;
+    margin-top: 45px;
+}
+
