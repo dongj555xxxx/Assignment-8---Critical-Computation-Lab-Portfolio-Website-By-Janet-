@@ -4,15 +4,120 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Optical Illusion | Janet Dong</title>
+
   <link rel="stylesheet" href="style.css">
+
   <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
   <script src="sketch-05.js" defer></script>
+
+  <style>
+    .project-detail {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 55px 0 80px;
+    }
+
+    .project-detail .eyebrow {
+      color: #43D9D9;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 4px;
+      margin-bottom: 22px;
+    }
+
+    .project-detail h1 {
+      color: #D93BCE;
+      font-size: clamp(48px, 8vw, 95px);
+      font-weight: 900;
+      line-height: 1.05;
+      letter-spacing: -3px;
+      text-shadow: 4px 4px #43D9D9;
+      margin-bottom: 45px;
+    }
+
+    .project-info {
+      margin-bottom: 55px;
+    }
+
+    .project-info h2 {
+      color: #43D9D9;
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      margin: 42px 0 18px;
+    }
+
+    .project-info p {
+      color: #B8DADA;
+      font-size: 16px;
+      line-height: 1.9;
+      letter-spacing: 0.2px;
+      margin-bottom: 18px;
+    }
+
+    .sketch-container {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 60px auto;
+      overflow: auto;
+    }
+
+    .sketch-container canvas {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    .project-detail .button {
+      display: inline-block;
+      color: #43D9D9 !important;
+      background: transparent;
+      border: 1px solid #43D9D9;
+      padding: 13px 22px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-decoration: none !important;
+      margin-top: 25px;
+      transition: all 0.2s ease;
+    }
+
+    .project-detail .button:hover {
+      background: #D93BCE;
+      border-color: #D93BCE;
+      color: #0D0D0D !important;
+    }
+
+    @media (max-width: 600px) {
+      .project-detail {
+        padding: 40px 0 60px;
+      }
+
+      .project-detail h1 {
+        letter-spacing: -2px;
+      }
+
+      .project-info p {
+        font-size: 15px;
+      }
+
+      .sketch-container {
+        justify-content: flex-start;
+      }
+    }
+  </style>
 </head>
 
 <body>
+
   <header>
     <a href="index.html" class="logo">JANET DONG</a>
+
     <nav>
       <a href="index.html#projects">PROJECTS</a>
       <a href="about.html">ABOUT</a>
@@ -21,28 +126,38 @@
   </header>
 
   <main class="project-detail">
+
     <p class="eyebrow">PROJECT 05</p>
+
     <h1>Optical Illusion</h1>
 
     <div class="project-info">
+
       <h2>Design Process</h2>
+
       <p>
         I started by sketching three different ideas using circles, triangles, and squares. I chose circles for my final design because I liked their soft and simple shapes. I used nested for loops to create a spiral pattern and used if/else statements to change the colors and sizes of the circles. I also added animation to make the pattern look like it is rotating and moving.
       </p>
 
       <h2>Reflection</h2>
+
       <p>
         My optical illusion could be used in digital backgrounds, clothing patterns, product packaging, or interactive installations. The moving circles create a sense of movement and attract people's attention. I think this design could make ordinary objects look more interesting and interactive.
       </p>
+
     </div>
 
     <div class="sketch-container" id="sketch-holder"></div>
 
-    <a href="index.html#projects" class="button">← BACK TO PROJECTS</a>
+    <a href="index.html#projects" class="button">
+      ← BACK TO PROJECTS
+    </a>
+
   </main>
 
   <footer>
     <p>JANET DONG © 2026</p>
   </footer>
+
 </body>
 </html>
