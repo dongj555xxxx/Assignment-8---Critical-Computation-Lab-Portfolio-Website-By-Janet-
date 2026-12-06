@@ -4,122 +4,129 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
   <title>Origin Stories and Creation Myths | Janet Dong</title>
 
   <link rel="stylesheet" href="style.css">
-
   <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
   <script src="sketch-07.js" defer></script>
 
   <style>
+    body {
+      background: #0D0D0D !important;
+      color: #FFFFFF !important;
+    }
+
     .project-detail {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 55px 0 80px;
+      max-width: 1100px !important;
+      margin: 0 auto !important;
+      padding: 55px 0 80px !important;
     }
 
     .project-detail .eyebrow {
-      color: #43D9D9;
-      font-size: 13px;
-      font-weight: 800;
-      letter-spacing: 4px;
-      margin-bottom: 22px;
+      color: #43D9D9 !important;
+      font-size: 13px !important;
+      font-weight: 800 !important;
+      letter-spacing: 4px !important;
+      margin-bottom: 22px !important;
     }
 
     .project-detail h1 {
-      color: #D93BCE;
-      font-size: clamp(48px, 8vw, 95px);
-      font-weight: 900;
-      line-height: 1.05;
-      letter-spacing: -3px;
-      text-shadow: 4px 4px #43D9D9;
-      margin-bottom: 45px;
+      color: #D93BCE !important;
+      font-size: clamp(48px, 8vw, 95px) !important;
+      font-weight: 900 !important;
+      line-height: 1.05 !important;
+      letter-spacing: -3px !important;
+      text-shadow: 4px 4px #43D9D9 !important;
+      margin-bottom: 45px !important;
     }
 
     .project-info {
-      margin-bottom: 55px;
+      margin-bottom: 55px !important;
     }
 
     .project-info h2 {
-      color: #43D9D9;
-      font-size: 21px;
-      font-weight: 800;
-      letter-spacing: 2px;
-      margin: 42px 0 18px;
+      color: #43D9D9 !important;
+      font-size: 21px !important;
+      font-weight: 800 !important;
+      letter-spacing: 2px !important;
+      margin: 42px 0 18px !important;
     }
 
     .project-info h3 {
-      color: #D93BCE;
-      font-size: 17px;
-      font-weight: 800;
-      letter-spacing: 1px;
-      margin: 30px 0 12px;
+      color: #D93BCE !important;
+      font-size: 17px !important;
+      font-weight: 800 !important;
+      letter-spacing: 1px !important;
+      margin: 30px 0 12px !important;
     }
 
     .project-info p {
-      color: #B8DADA;
-      font-size: 16px;
-      line-height: 1.9;
-      letter-spacing: 0.2px;
-      margin-bottom: 18px;
+      color: #B8DADA !important;
+      font-size: 16px !important;
+      line-height: 1.9 !important;
+      letter-spacing: 0.2px !important;
+      margin-bottom: 18px !important;
     }
 
     .project-info strong {
-      color: #43D9D9;
+      color: #43D9D9 !important;
     }
 
     .sketch-container {
-      width: 100%;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      margin: 60px auto;
-      overflow: auto;
+      width: 100% !important;
+      display: flex !important;
+      justify-content: center !important;
+      align-items: center !important;
+      margin: 60px auto !important;
+      overflow: auto !important;
     }
 
     .sketch-container canvas {
-      display: block;
-      max-width: 100%;
-      height: auto;
+      display: block !important;
+      max-width: 100% !important;
+      height: auto !important;
     }
 
-    .project-detail .button {
-      display: inline-block;
+    .project-detail a.button {
+      display: inline-block !important;
       color: #43D9D9 !important;
-      background: transparent;
-      border: 1px solid #43D9D9;
-      padding: 13px 22px;
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: 13px;
-      font-weight: 800;
-      letter-spacing: 2px;
+      background: transparent !important;
+      border: 1px solid #43D9D9 !important;
+      border-radius: 0 !important;
+      padding: 13px 22px !important;
+      min-width: 0 !important;
+      font-family: Arial, Helvetica, sans-serif !important;
+      font-size: 13px !important;
+      font-weight: 800 !important;
+      letter-spacing: 2px !important;
       text-decoration: none !important;
-      margin-top: 25px;
-      transition: all 0.2s ease;
+      box-shadow: none !important;
+      outline: none !important;
+      margin-top: 25px !important;
+      transition: all 0.2s ease !important;
     }
 
-    .project-detail .button:hover {
-      background: #D93BCE;
-      border-color: #D93BCE;
+    .project-detail a.button:hover {
+      background: #D93BCE !important;
+      border: 1px solid #D93BCE !important;
       color: #0D0D0D !important;
     }
 
     @media (max-width: 600px) {
       .project-detail {
-        padding: 40px 0 60px;
+        padding: 40px 0 60px !important;
       }
 
       .project-detail h1 {
-        letter-spacing: -2px;
+        letter-spacing: -2px !important;
       }
 
       .project-info p {
-        font-size: 15px;
+        font-size: 15px !important;
       }
 
       .sketch-container {
-        justify-content: flex-start;
+        justify-content: flex-start !important;
       }
     }
   </style>
@@ -129,7 +136,6 @@
 
   <header>
     <a href="index.html" class="logo">JANET DONG</a>
-
     <nav>
       <a href="index.html#projects">PROJECTS</a>
       <a href="about.html">ABOUT</a>
@@ -140,7 +146,6 @@
   <main class="project-detail">
 
     <p class="eyebrow">PROJECT 07</p>
-
     <h1>Origin Stories and<br>Creation Myths</h1>
 
     <div class="project-info">
