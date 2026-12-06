@@ -1,7 +1,8 @@
 
-/* =========================
-   GLOBAL SETTINGS
-========================= */
+/* =====================================
+   JANET DONG — CC LAB PORTFOLIO
+   GLOBAL STYLE
+===================================== */
 
 * {
     margin: 0;
@@ -15,27 +16,27 @@ html {
 
 body {
     background: #0D0D0D;
-    color: #DDDDDD;
+    color: #B8DADA;
     font-family: Arial, Helvetica, sans-serif;
-    padding: 30px 5%;
+    padding: 25px 5%;
     line-height: 1.8;
 }
 
-/* =========================
+/* =====================================
    HEADER & NAVIGATION
-========================= */
+===================================== */
 
 header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding-bottom: 22px;
+    padding-bottom: 20px;
     border-bottom: 1px solid #43D9D9;
 }
 
 .logo {
     color: #D93BCE;
-    font-size: 24px;
+    font-size: 25px;
     font-weight: 900;
     text-decoration: none;
     letter-spacing: 2px;
@@ -43,7 +44,7 @@ header {
 
 nav {
     display: flex;
-    gap: 28px;
+    gap: 25px;
     align-items: center;
 }
 
@@ -60,12 +61,12 @@ nav a:hover {
     color: #D93BCE;
 }
 
-/* =========================
+/* =====================================
    HOME PAGE
-========================= */
+===================================== */
 
 .hero {
-    min-height: 75vh;
+    min-height: 80vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -74,8 +75,8 @@ nav a:hover {
 
 .hero h1 {
     font-size: clamp(90px, 19vw, 240px);
-    line-height: 0.85;
-    letter-spacing: -10px;
+    line-height: 0.8;
+    letter-spacing: -12px;
     margin: 45px 0;
     font-weight: 900;
     color: #D93BCE;
@@ -93,9 +94,9 @@ nav a:hover {
     letter-spacing: 3px;
 }
 
-/* =========================
+/* =====================================
    GENERAL SECTIONS
-========================= */
+===================================== */
 
 section {
     padding: 65px 0;
@@ -113,18 +114,51 @@ section h2 {
 section p {
     font-size: 17px;
     line-height: 1.9;
-    color: #DDDDDD;
-    max-width: 850px;
+    color: #B8DADA;
 }
 
-/* =========================
-   PROJECT PAGES
-========================= */
+/* =====================================
+   PROJECT PAGE
+===================================== */
 
 .project-page {
     max-width: 1100px;
     margin: 0 auto;
 }
+
+.project-page h1,
+body h1 {
+    color: #D93BCE;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: clamp(42px, 7vw, 82px);
+    font-weight: 900;
+    letter-spacing: -2px;
+    line-height: 1.05;
+    text-shadow: 3px 3px #43D9D9;
+    margin-bottom: 30px;
+}
+
+.project-page h2,
+body h2 {
+    color: #43D9D9;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin: 30px 0 15px;
+}
+
+.project-page p,
+body p {
+    color: #B8DADA;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.9;
+    letter-spacing: 0.2px;
+}
+
+/* Project number */
 
 .project-number {
     color: #43D9D9;
@@ -134,33 +168,20 @@ section p {
     margin: 65px 0 20px;
 }
 
-.project-page h1 {
-    color: #D93BCE;
-    font-size: clamp(45px, 8vw, 95px);
-    font-weight: 900;
-    line-height: 1;
-    letter-spacing: -3px;
-    margin-bottom: 45px;
-    text-shadow: 3px 3px #43D9D9;
+/* Project text sections */
+
+.project-description,
+.design-process,
+.reflection,
+.background-story {
+    margin: 45px 0;
+    padding-top: 30px;
+    border-top: 1px solid #333333;
 }
 
-.project-page h2 {
-    color: #43D9D9;
-    font-size: 20px;
-    font-weight: 800;
-    letter-spacing: 3px;
-    margin-bottom: 18px;
-}
-
-.project-page p {
-    color: #DDDDDD;
-    font-size: 17px;
-    line-height: 1.9;
-    max-width: 850px;
-    margin-bottom: 25px;
-}
-
-/* P5 SKETCH */
+/* =====================================
+   P5.JS SKETCH
+===================================== */
 
 .sketch-container {
     width: 100%;
@@ -177,20 +198,34 @@ section p {
     height: auto;
 }
 
-/* PROJECT TEXT SECTIONS */
+/* =====================================
+   BACK TO PROJECTS LINK
+===================================== */
 
-.project-description,
-.design-process,
-.reflection,
-.background-story {
-    margin: 55px 0;
-    padding-top: 30px;
-    border-top: 1px solid #333333;
+.back-link,
+a.back-link,
+body a[href*="projects"] {
+    display: inline-block;
+    color: #43D9D9 !important;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-decoration: none !important;
+    text-transform: uppercase;
+    margin: 35px 0;
+    transition: color 0.2s ease;
 }
 
-/* =========================
-   ABOUT & REFLECTION PAGES
-========================= */
+.back-link:hover,
+a.back-link:hover,
+body a[href*="projects"]:hover {
+    color: #D93BCE !important;
+}
+
+/* =====================================
+   ABOUT & REFLECTION
+===================================== */
 
 .about-page,
 .reflection-page {
@@ -218,34 +253,15 @@ section p {
 
 .about-page p,
 .reflection-page p {
-    color: #DDDDDD;
+    color: #B8DADA;
     font-size: 17px;
     line-height: 1.9;
     max-width: 850px;
 }
 
-/* =========================
-   LINKS
-========================= */
-
-a.back-link,
-.back-link {
-    display: inline-block;
-    color: #D93BCE;
-    text-decoration: none;
-    font-weight: bold;
-    letter-spacing: 2px;
-    margin: 45px 0;
-}
-
-a.back-link:hover,
-.back-link:hover {
-    color: #43D9D9;
-}
-
-/* =========================
+/* =====================================
    PROJECT LIST
-========================= */
+===================================== */
 
 #projects {
     background: #D93BCE;
@@ -267,9 +283,9 @@ a.back-link:hover,
     color: #FFFFFF;
 }
 
-/* =========================
+/* =====================================
    FOOTER
-========================= */
+===================================== */
 
 footer {
     padding: 35px 0;
@@ -279,9 +295,9 @@ footer {
     letter-spacing: 2px;
 }
 
-/* =========================
+/* =====================================
    MOBILE
-========================= */
+===================================== */
 
 @media (max-width: 600px) {
 
@@ -326,62 +342,3 @@ footer {
         padding: 45px 0;
     }
 }
-
-/* =========================
-   PROJECT PAGE FINAL TOUCHES
-========================= */
-
-/* Back to Projects link */
-.back-link,
-a.back-link,
-.project-page a[href*="index.html"] {
-    display: inline-block;
-    color: #43D9D9 !important;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 15px;
-    font-weight: 800;
-    letter-spacing: 2px;
-    text-decoration: none !important;
-    text-transform: uppercase;
-    margin: 35px 0;
-    transition: color 0.2s ease;
-}
-
-.back-link:hover,
-a.back-link:hover,
-.project-page a[href*="index.html"]:hover {
-    color: #D93BCE !important;
-}
-
-/* Project descriptions */
-.project-page p,
-.project-description p,
-.description p {
-    color: #B8DADA;
-    font-size: 17px;
-    line-height: 1.9;
-    font-weight: 400;
-    letter-spacing: 0.2px;
-}
-
-/* Description headings */
-.project-page h2,
-.project-description h2 {
-    color: #43D9D9;
-    font-size: 19px;
-    font-weight: 800;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    margin-bottom: 20px;
-}
-
-/* Project text sections */
-.project-description,
-.design-process,
-.reflection,
-.background-story {
-    border-top: 1px solid #333333;
-    padding-top: 30px;
-    margin-top: 45px;
-}
-
