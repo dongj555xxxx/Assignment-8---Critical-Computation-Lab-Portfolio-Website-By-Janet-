@@ -4,15 +4,120 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Experimental Clock | Janet Dong</title>
+
   <link rel="stylesheet" href="style.css">
+
   <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
   <script src="sketch-03.js" defer></script>
+
+  <style>
+    .project-detail {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 55px 0 80px;
+    }
+
+    .project-detail .eyebrow {
+      color: #43D9D9;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 4px;
+      margin-bottom: 22px;
+    }
+
+    .project-detail h1 {
+      color: #D93BCE;
+      font-size: clamp(48px, 8vw, 95px);
+      font-weight: 900;
+      line-height: 1.05;
+      letter-spacing: -3px;
+      text-shadow: 4px 4px #43D9D9;
+      margin-bottom: 45px;
+    }
+
+    .project-info {
+      margin-bottom: 55px;
+    }
+
+    .project-info h2 {
+      color: #43D9D9;
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      margin: 42px 0 18px;
+    }
+
+    .project-info p {
+      color: #B8DADA;
+      font-size: 16px;
+      line-height: 1.9;
+      letter-spacing: 0.2px;
+      margin-bottom: 18px;
+    }
+
+    .sketch-container {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 60px auto;
+      overflow: auto;
+    }
+
+    .sketch-container canvas {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    .project-detail .button {
+      display: inline-block;
+      color: #43D9D9 !important;
+      background: transparent;
+      border: 1px solid #43D9D9;
+      padding: 13px 22px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-decoration: none !important;
+      margin-top: 25px;
+      transition: all 0.2s ease;
+    }
+
+    .project-detail .button:hover {
+      background: #D93BCE;
+      border-color: #D93BCE;
+      color: #0D0D0D !important;
+    }
+
+    @media (max-width: 600px) {
+      .project-detail {
+        padding: 40px 0 60px;
+      }
+
+      .project-detail h1 {
+        letter-spacing: -2px;
+      }
+
+      .project-info p {
+        font-size: 15px;
+      }
+
+      .sketch-container {
+        justify-content: flex-start;
+      }
+    }
+  </style>
 </head>
 
 <body>
+
   <header>
     <a href="index.html" class="logo">JANET DONG</a>
+
     <nav>
       <a href="index.html#projects">PROJECTS</a>
       <a href="about.html">ABOUT</a>
@@ -21,16 +126,21 @@
   </header>
 
   <main class="project-detail">
+
     <p class="eyebrow">PROJECT 03</p>
+
     <h1>Experimental Clock</h1>
 
     <div class="project-info">
+
       <h2>Description</h2>
+
       <p>
         My experimental clock is a Flower Clock. Instead of using seconds or minutes to show time, I use the number of petals on a flower. Every second that passes, one more petal is added to the flower. The flower starts as a small bud, then slowly becomes a complete flower. When the flower reaches 12 petals, it stays complete for a short time and then resets and starts again. This is different from a normal clock because I am not showing the exact time with numbers. The flower itself shows how much time has passed. The more petals there are, the more time has passed. This changes the way I think about time because I can see time as something that grows instead of just something that is counted.
       </p>
 
       <h2>Design Process</h2>
+
       <p>
         At the beginning, I brainstormed three different ways to track time. My first idea was a Plant Clock. Time would move forward as a plant grew. The plant could start small, grow taller, develop leaves, and eventually bloom. My second idea was a Water Clock. Time would move forward as water moved and the water level changed. The water could slowly collect in a container and then reset when the container became full. My third idea was a Heartbeat Clock. Time would move forward with each heartbeat. The heart would expand and contract, and one complete heartbeat would represent one unit of time. After thinking about the three ideas, I chose the Flower Clock. I liked the visual idea of watching one flower slowly become complete. I also thought it would be easier to show the passage of time visually with the petals.
       </p>
@@ -40,18 +150,24 @@
       </p>
 
       <h2>Reflection</h2>
+
       <p>
         Through this assignment, I learned that a clock does not have to look like a normal clock. Time can be represented through movement, growth, or changes in an object. I also learned how to use millis() to connect an animation to time. In my project, I used millis() to count how many seconds had passed and then used that number to control the number of petals. One thing I found interesting was that changing the rules of the clock also changed how I thought about time. Instead of thinking about time as numbers, I started thinking about time as a process of change. Overall, I liked making an unconventional clock because I could create my own rules for how time works.
       </p>
+
     </div>
 
     <div class="sketch-container" id="sketch-holder"></div>
 
-    <a href="index.html#projects" class="button">← BACK TO PROJECTS</a>
+    <a href="index.html#projects" class="button">
+      ← BACK TO PROJECTS
+    </a>
+
   </main>
 
   <footer>
     <p>JANET DONG © 2026</p>
   </footer>
+
 </body>
 </html>
