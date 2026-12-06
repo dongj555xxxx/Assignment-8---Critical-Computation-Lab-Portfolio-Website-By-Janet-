@@ -4,15 +4,120 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Face Generator | Janet Dong</title>
+
   <link rel="stylesheet" href="style.css">
+
   <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
   <script src="sketch-02.js" defer></script>
+
+  <style>
+    .project-detail {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 55px 0 80px;
+    }
+
+    .project-detail .eyebrow {
+      color: #43D9D9;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 4px;
+      margin-bottom: 22px;
+    }
+
+    .project-detail h1 {
+      color: #D93BCE;
+      font-size: clamp(48px, 8vw, 95px);
+      font-weight: 900;
+      line-height: 1.05;
+      letter-spacing: -3px;
+      text-shadow: 4px 4px #43D9D9;
+      margin-bottom: 45px;
+    }
+
+    .project-info {
+      margin-bottom: 55px;
+    }
+
+    .project-info h2 {
+      color: #43D9D9;
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      margin: 42px 0 18px;
+    }
+
+    .project-info p {
+      color: #B8DADA;
+      font-size: 16px;
+      line-height: 1.9;
+      letter-spacing: 0.2px;
+      margin-bottom: 18px;
+    }
+
+    .sketch-container {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 60px auto;
+      overflow: auto;
+    }
+
+    .sketch-container canvas {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    .project-detail .button {
+      display: inline-block;
+      color: #43D9D9 !important;
+      background: transparent;
+      border: 1px solid #43D9D9;
+      padding: 13px 22px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-decoration: none !important;
+      margin-top: 25px;
+      transition: all 0.2s ease;
+    }
+
+    .project-detail .button:hover {
+      background: #D93BCE;
+      border-color: #D93BCE;
+      color: #0D0D0D !important;
+    }
+
+    @media (max-width: 600px) {
+      .project-detail {
+        padding: 40px 0 60px;
+      }
+
+      .project-detail h1 {
+        letter-spacing: -2px;
+      }
+
+      .project-info p {
+        font-size: 15px;
+      }
+
+      .sketch-container {
+        justify-content: flex-start;
+      }
+    }
+  </style>
 </head>
 
 <body>
+
   <header>
     <a href="index.html" class="logo">JANET DONG</a>
+
     <nav>
       <a href="index.html#projects">PROJECTS</a>
       <a href="about.html">ABOUT</a>
@@ -21,28 +126,38 @@
   </header>
 
   <main class="project-detail">
+
     <p class="eyebrow">PROJECT 02</p>
+
     <h1>Face Generator</h1>
 
     <div class="project-info">
+
       <h2>Design Process</h2>
+
       <p>
         I started by sketching a face at maximum and minimum scale. I wanted to keep the face simple while showing different emotions through feature size. For the maximum face, I made the face and eyes bigger to make it feel more expressive and energetic. For the minimum face, I made the face and features smaller so it feels quieter and simpler. Then I transferred the face into p5.js. I used variables and random() to change the size of the face, eyes, and mouth. I also used mouseX and mouseY so the face changes when I move my mouse. I used mousePressed() to create another random variation. My design sketches show the maximum and minimum versions of the face. One thing I would improve is that my original sketch included eyelashes in the maximum face, which I found challenging to code later, so I removed the eyelashes element. Next time, or when I’m more skilled at coding, I would include them. In addition, I used the color pink as the background because it's my favorite color.
       </p>
 
       <h2>What I Discovered</h2>
+
       <p>
         Through this assignment, I discovered that small changes in facial-feature size can change how a face feels. A bigger face and bigger eyes can make the face feel more expressive, while smaller features can make it feel quieter or more neutral. I also learned that using parameters in code lets you create many different versions of the same face. I also found it really interesting that, while the mouse moves, the face moves with it; it's like creating a new face every time I move, even if it’s a slight move.
       </p>
+
     </div>
 
     <div class="sketch-container" id="sketch-holder"></div>
 
-    <a href="index.html#projects" class="button">← BACK TO PROJECTS</a>
+    <a href="index.html#projects" class="button">
+      ← BACK TO PROJECTS
+    </a>
+
   </main>
 
   <footer>
     <p>JANET DONG © 2026</p>
   </footer>
+
 </body>
 </html>
