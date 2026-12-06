@@ -4,15 +4,120 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Data Portrait | Janet Dong</title>
+
   <link rel="stylesheet" href="style.css">
+
   <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
   <script src="sketch-06.js" defer></script>
+
+  <style>
+    .project-detail {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 55px 0 80px;
+    }
+
+    .project-detail .eyebrow {
+      color: #43D9D9;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 4px;
+      margin-bottom: 22px;
+    }
+
+    .project-detail h1 {
+      color: #D93BCE;
+      font-size: clamp(48px, 8vw, 95px);
+      font-weight: 900;
+      line-height: 1.05;
+      letter-spacing: -3px;
+      text-shadow: 4px 4px #43D9D9;
+      margin-bottom: 45px;
+    }
+
+    .project-info {
+      margin-bottom: 55px;
+    }
+
+    .project-info h2 {
+      color: #43D9D9;
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      margin: 42px 0 18px;
+    }
+
+    .project-info p {
+      color: #B8DADA;
+      font-size: 16px;
+      line-height: 1.9;
+      letter-spacing: 0.2px;
+      margin-bottom: 18px;
+    }
+
+    .sketch-container {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 60px auto;
+      overflow: auto;
+    }
+
+    .sketch-container canvas {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    .project-detail .button {
+      display: inline-block;
+      color: #43D9D9 !important;
+      background: transparent;
+      border: 1px solid #43D9D9;
+      padding: 13px 22px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-decoration: none !important;
+      margin-top: 25px;
+      transition: all 0.2s ease;
+    }
+
+    .project-detail .button:hover {
+      background: #D93BCE;
+      border-color: #D93BCE;
+      color: #0D0D0D !important;
+    }
+
+    @media (max-width: 600px) {
+      .project-detail {
+        padding: 40px 0 60px;
+      }
+
+      .project-detail h1 {
+        letter-spacing: -2px;
+      }
+
+      .project-info p {
+        font-size: 15px;
+      }
+
+      .sketch-container {
+        justify-content: flex-start;
+      }
+    }
+  </style>
 </head>
 
 <body>
+
   <header>
     <a href="index.html" class="logo">JANET DONG</a>
+
     <nav>
       <a href="index.html#projects">PROJECTS</a>
       <a href="about.html">ABOUT</a>
@@ -21,33 +126,44 @@
   </header>
 
   <main class="project-detail">
+
     <p class="eyebrow">PROJECT 06</p>
+
     <h1>Data Portrait</h1>
 
     <div class="project-info">
+
       <h2>Description</h2>
+
       <p>
         My Data Portrait is based on my WHOOP data over seven days. I tracked eight metrics: Recovery, Strain, Steps, HRV, Sleep Performance, Sleep Efficiency, Average Heart Rate, and Calories. I wanted to understand my daily habits and how my activity, sleep, and recovery changed throughout the week.
       </p>
 
       <h2>Instruction</h2>
+
       <p>
         The portrait contains seven circles, with each circle representing one day. Each color represents a different WHOOP metric. The number of small lines in each colored section represents the value of that metric, converted into a scale of 1 to 10 lines. The circles slowly rotate to represent the continuous rhythm of daily life. Viewers can use the color legend to identify each metric and compare patterns across the seven days.
       </p>
 
       <h2>Reflection</h2>
+
       <p>
         Through tracking my WHOOP data, I realized that my daily activity, sleep, and recovery do not always follow the same pattern. Some days, my recovery was higher, while on other days it was much lower. I also noticed that my steps and sleep performance changed throughout the week. This process helped me pay more attention to my daily habits instead of relying only on how I felt. Data visualization helped me turn numbers into a visual pattern that was easier to compare and understand. Using colors, circles, and movement made the data feel more personal and expressive. However, simplifying each metric into a small number of lines also meant losing some details and accuracy. The visualization cannot fully explain why my data changed or how I felt on each day. I learned that data can reveal patterns, but it cannot tell the whole story of a person.
       </p>
+
     </div>
 
     <div class="sketch-container" id="sketch-holder"></div>
 
-    <a href="index.html#projects" class="button">← BACK TO PROJECTS</a>
+    <a href="index.html#projects" class="button">
+      ← BACK TO PROJECTS
+    </a>
+
   </main>
 
   <footer>
     <p>JANET DONG © 2026</p>
   </footer>
+
 </body>
 </html>
