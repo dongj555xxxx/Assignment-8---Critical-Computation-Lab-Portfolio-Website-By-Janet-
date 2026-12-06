@@ -4,11 +4,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
   <title>Optical Illusion | Janet Dong</title>
 
   <link rel="stylesheet" href="style.css">
-
   <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
   <script src="sketch-05.js" defer></script>
 
@@ -77,24 +75,28 @@
       height: auto !important;
     }
 
-    .project-detail .button {
+    .project-detail a.button {
       display: inline-block !important;
       color: #43D9D9 !important;
       background: transparent !important;
       border: 1px solid #43D9D9 !important;
+      border-radius: 0 !important;
       padding: 13px 22px !important;
+      min-width: 0 !important;
       font-family: Arial, Helvetica, sans-serif !important;
       font-size: 13px !important;
       font-weight: 800 !important;
       letter-spacing: 2px !important;
       text-decoration: none !important;
+      box-shadow: none !important;
+      outline: none !important;
       margin-top: 25px !important;
       transition: all 0.2s ease !important;
     }
 
-    .project-detail .button:hover {
+    .project-detail a.button:hover {
       background: #D93BCE !important;
-      border-color: #D93BCE !important;
+      border: 1px solid #D93BCE !important;
       color: #0D0D0D !important;
     }
 
@@ -122,7 +124,6 @@
 
   <header>
     <a href="index.html" class="logo">JANET DONG</a>
-
     <nav>
       <a href="index.html#projects">PROJECTS</a>
       <a href="about.html">ABOUT</a>
@@ -133,7 +134,6 @@
   <main class="project-detail">
 
     <p class="eyebrow">PROJECT 05</p>
-
     <h1>Optical Illusion</h1>
 
     <div class="project-info">
